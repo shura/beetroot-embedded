@@ -1,0 +1,48 @@
+1. Base Components
+
+1.1 ESP32-S3 N16R8 – Development Board
+1.2 STM32F411CEU6 “Black Pill” – Development Board
+1.3 ST-Link V2 – Debugger / Programmer (clone)
+1.4 (MISSING) WeAct Mini Debugger (ST-Link V2.1) – Debugger / Programmer 
+1.5 Logic Analyzer (8-Channel, 24 MHz) – Debugging Tool
+1.6 USB-TTL Serial Adapter (CH340) – Communication Tool
+1.7 Digital Multimeter (UNI-T UT33C+) – Measurement Tool
+
+2. Passive Components, Analogue Sensors
+
+2.1 LED (Light Emitting Diode) – Basic Output Component
+2.2 Resistors (0.5W) – Passive Component
+2.3 NTC Thermistor (10kΩ) – Temperature Sensor (x2)
+2.4 Photoresistor (LDR) – Light Sensor (x2)
+2.5 Potentiometer (10kΩ / 20kΩ) – Adjustable Resistor
+2.6 Capacitors (10nF, 100nF, 100µF) – Passive Component
+2.7 Diode (1N4001 / 1N4007) – Protection Component (x4)
+2.8 Transistors (BJT: 2N2222, BC547B, BC557B) – Switching Component (x12)
+2.9 Tact Switch – Digital Input Component (x2)
+
+3. Modules, Actuators, Digital Sensors
+
+3.1 Relay Module - Isolated Switching Module
+3.2 DC Motor - Brushed Motor Actuator
+3.3 Servo Motor SG90 - Position Control Actuator
+3.4 Rotary Encoder Module (KY-040) - Incremental Input Component
+3.5 BME280 - Temperature, Humidity, Pressure Sensor
+3.6 DS18B20 - Digital Temperature Sensor
+3.7 DS1307 RTC Module - Real-Time Clock
+3.8 SSD1306 - 128x64 OLED Display (I2C)
+3.9 Passive Buzzer - Sound Output Component
+3.10 CAN Transceiver MCP2515 (STM32) - MCP2515 + TJA1050 CAN Bus Module
+3.11 CAN Transceiver MCP2551 (ESP32) - High-Speed CAN Transceiver Module
+
+4. Tools
+
+4.1 Soldering Iron GVDA GD300 Type-C 65W - Lab Soldering Tool
+4.2 Solder CYNEL Sn60Pb40-SW26/2.5% 1.0mm - Solder Wire
+4.3 Soldering Flux NC559 - Soldering Aid
+4.4 Breadboard - Solderless Prototyping Tool
+4.5 Jumper Wires (Dupont) - Breadboard Connection Wires
+4.6 Cellulose Sponge - Soldering Tip Cleaning Tool
+4.7 (MISSING) Metal Wire Sponge - Soldering Tip Cleaning Tool
+4.8 (MISSING) Chemicals for Tip Cleaning - Soldering Maintenance Materials
+4.9 Tweezers SAK-15 - Precision Tweezers
+

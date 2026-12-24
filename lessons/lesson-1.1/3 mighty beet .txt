@@ -1,0 +1,10 @@
+				ESP32-S3 N16R8							STM32F411 Black Pill
+Core			2xXtensa LX7							1xArm Cortex-M4 + FPU
+Freq			до 240MHz								до 100 MHz
+Flash			16 MB Quad SPI (module)					512 kB (chip)
+SRAM			512 kB(chip) 							128 kB (chip)
+PSRAM			8 MB Octal SPI(module)					-
+Radio			WiFi, BLE								-
+GPIO			36										34
+Flashing		USB-UART (COM)							SWD (ST-Link V2)
+				USB (USB)								USB DFU
